@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ishwari Manpower Supplier & Multi Services | Jalna</title>
+
+  <meta name="description"
+        content="Ishwari Manpower Supplier & Multi Services - Reliable manpower supply and job placement services in Jalna, Maharashtra.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #172033;
+      background: #f7f9fc;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #071a35;
+      color: white;
+      padding: 18px 7%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 15px rgba(0,0,0,.15);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .logo span {
+      color: #ffb703;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #ffb703;
+    }
+
+    .hero {
+      min-height: 88vh;
+      display: flex;
+      align-items: center;
+      padding: 70px 7%;
+      background:
+        linear-gradient(rgba(7,26,53,.86), rgba(7,26,53,.86)),
+        radial-gradient(circle at top right, #164e8a, #071a35);
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 850px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255,183,3,.15);
+      color: #ffca3a;
+      padding: 8px 16px;
+      border-radius: 30px;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 72px);
+      line-height: 1.08;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 700px;
+      color: #e4ebf5;
+      margin-bottom: 32px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: .25s;
+    }
+
+    .primary {
+      background: #ffb703;
+      color: #111;
+    }
+
+    .primary:hover {
+      background: #ffd166;
+      transform: translateY(-2px);
+    }
+
+    .secondary {
+      border: 1px solid white;
+      color: white;
+    }
+
+    .secondary:hover {
+      background: white;
+      color: #071a35;
+    }
+
+    section {
+      padding: 80px 7%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-title h2 {
+      font-size: 38px;
+      color: #071a35;
+      margin-bottom: 10px;
+    }
+
+    .section-title p {
+      color: #64748b;
+    }
+
+    .about {
+      background: white;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 45px;
+      align-items: center;
+    }
+
+    .about h3 {
+      font-size: 30px;
+      margin-bottom: 18px;
+    }
+
+    .about p {
+      color: #526176;
+      margin-bottom: 15px;
+    }
+
+    .highlight-box {
+      background: #071a35;
+      color: white;
+      padding: 35px;
+      border-radius: 18px;
+      box-shadow: 0 15px 40px rgba(7,26,53,.18);
+    }
+
+    .highlight-box h3 {
+      color: #ffb703;
+    }
+
+    .services {
+      background: #f7f9fc;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 16px;
+      border: 1px solid #e7ebf2;
+      transition: .25s;
+    }
+
+    .card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 15px 35px rgba(0,0,0,.08);
+    }
+
+    .icon {
+      width: 55px;
+      height: 55px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      background: #fff3cd;
+      font-size: 27px;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #071a35;
+    }
+
+    .card p {
+      color: #64748b;
+    }
+
+    .jobs {
+      background: white;
+    }
+
+    .job-list {
+      max-width: 900px;
+      margin: auto;
+      display: grid;
+      gap: 15px;
+    }
+
+    .job {
+      padding: 22px;
+      border: 1px solid #e3e8f0;
+      border-radius: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      background: #fff;
+    }
+
+    .job h3 {
+      color: #071a35;
+      margin-bottom: 5px;
+    }
+
+    .job p {
+      color: #64748b;
+    }
+
+    .contact {
+      background: #071a35;
+      color: white;
+    }
+
+    .contact .section-title h2 {
+      color: white;
+    }
+
+    .contact .section-title p {
+      color: #cbd5e1;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .contact-card {
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.12);
+      padding: 28px;
+      border-radius: 14px;
+    }
+
+    .contact-card h3 {
+      color: #ffb703;
+      margin-bottom: 10px;
+    }
+
+    .contact-card a {
+      color: white;
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    footer {
+      background: #041126;
+      color: #aeb9ca;
+      text-align: center;
+      padding: 25px;
+      font-size: 14px;
+    }
+
+    .whatsapp {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 58px;
+      height: 58px;
+      background: #25d366;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 28px;
+      box-shadow: 0 5px 20px rgba(0,0,0,.25);
+      z-index: 2000;
+    }
+
+    @media(max-width: 800px) {
+      nav ul {
+        display: none;
+      }
+
+      .about-grid,
+      .cards,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .job {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      section {
+        padding: 60px 5%;
+      }
+
+      .hero {
+        padding: 60px 5%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div class="logo">
+      Ishwari <span>Manpower</span>
+    </div>
+
+    <ul>
+      <li><a href="#home">होम</a></li>
+      <li><a href="#about">आमच्याबद्दल</a></li>
+      <li><a href="#services">सेवा</a></li>
+      <li><a href="#jobs">नोकऱ्या</a></li>
+      <li><a href="#contact">संपर्क</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+
+    <div class="badge">विश्वसनीय मनुष्यबळ सेवा</div>
+
+    <h1>
+      योग्य व्यक्ती.<br>
+      योग्य नोकरी.
+    </h1>
+
+    <p>
+      <strong>Ishwari Manpower Supplier & Multi Services</strong>
+      तर्फे विविध क्षेत्रांसाठी विश्वासार्ह मनुष्यबळ पुरवठा
+      आणि रोजगार संधी उपलब्ध करून दिल्या जातात.
+    </p>
+
+    <div class="buttons">
+      <a class="btn primary" href="#jobs">नोकरी शोधा</a>
+      <a class="btn secondary" href="#contact">आमच्याशी संपर्क करा</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+
+  <div class="section-title">
+    <h2>आमच्याबद्दल</h2>
+    <p>विश्वासार्ह मनुष्यबळ आणि रोजगार सेवा</p>
+  </div>
+
+  <div class="about-grid">
+
+    <div>
+      <h3>आपल्या गरजेनुसार योग्य मनुष्यबळ</h3>
+
+      <p>
+        Ishwari Manpower Supplier & Multi Services ही
+        मनुष्यबळ पुरवठा आणि जॉब प्लेसमेंट क्षेत्रात काम करणारी
+        सेवा आहे.
+      </p>
+
+      <p>
+        नोकरी शोधणाऱ्या उमेदवारांना योग्य रोजगाराच्या संधी
+        मिळवून देणे तसेच व्यवसायांना आवश्यक मनुष्यबळ उपलब्ध
+        करून देणे हा आमचा मुख्य उद्देश आहे.
+      </p>
+    </div>
+
+    <div class="highlight-box">
+      <h3>आमचे उद्दिष्ट</h3>
+
+      <p>
+        योग्य कौशल्य असलेल्या व्यक्तींना योग्य रोजगाराशी जोडणे
+        आणि व्यवसायांना विश्वासार्ह मनुष्यबळ उपलब्ध करून देणे.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="services" id="services">
+
+  <div class="section-title">
+    <h2>आमच्या सेवा</h2>
+    <p>व्यवसाय आणि उमेदवारांसाठी मनुष्यबळ सेवा</p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="icon">👷</div>
+      <h3>मनुष्यबळ पुरवठा</h3>
+      <p>
+        कंपन्या आणि व्यवसायांच्या गरजेनुसार
+        आवश्यक मनुष्यबळ उपलब्ध करून देणे.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">💼</div>
+      <h3>जॉब प्लेसमेंट</h3>
+      <p>
+        नोकरी शोधणाऱ्या उमेदवारांना उपलब्ध
+        रोजगाराच्या संधींशी जोडणे.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏢</div>
+      <h3>कंपनीसाठी स्टाफ</h3>
+      <p>
+        विविध व्यवसायांसाठी आवश्यक कर्मचारी
+        आणि स्टाफ उपलब्ध करून देण्याची सेवा.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="jobs" id="jobs">
+
+  <div class="section-title">
+    <h2>नोकरीच्या संधी</h2>
+    <p>नवीन रोजगार संधींसाठी आमच्याशी संपर्क करा</p>
+  </div>
+
+  <div class="job-list">
+
+    <div class="job">
+      <div>
+        <h3>हॉटेल / रेस्टॉरंट स्टाफ</h3>
+        <p>वेटर, किचन स्टाफ आणि इतर कर्मचारी</p>
+      </div>
+      <a class="btn primary" href="#contact">Apply</a>
+    </div>
+
+    <div class="job">
+      <div>
+        <h3>फॅक्टरी / इंडस्ट्री स्टाफ</h3>
+        <p>विविध औद्योगिक कामांसाठी कर्मचारी</p>
+      </div>
+      <a class="btn primary" href="#contact">Apply</a>
+    </div>
+
+    <div class="job">
+      <div>
+        <h3>सिक्युरिटी / सपोर्ट स्टाफ</h3>
+        <p>आवश्यकतेनुसार विविध सपोर्ट कर्मचारी</p>
+      </div>
+      <a class="btn primary" href="#contact">Apply</a>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+  <div class="section-title">
+    <h2>संपर्क करा</h2>
+    <p>नोकरी किंवा मनुष्यबळासाठी आजच संपर्क करा</p>
+  </div>
+
+  <div class="contact-grid">
+
+    <div class="contact-card">
+      <h3>📞 Rameshwar Thorat</h3>
+      <a href="tel:+919922612713">
+        +91 99226 12713
+      </a>
+    </div>
+
+    <div class="contact-card">
+      <h3>📍 कार्यालय</h3>
+      <p>
+        Industrial Area, MIDC,<br>
+        Jalna, Maharashtra – 431203
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Ishwari Manpower Supplier & Multi Services.
+  All Rights Reserved.
+</footer>
+
+<a
+  class="whatsapp"
+  href="https://wa.me/919922612713?text=Hello%20Ishwari%20Manpower%20Supplier%2C%20I%20want%20to%20know%20about%20job%20opportunities."
+  target="_blank"
+  aria-label="WhatsApp">
+  💬
+</a>
+
+</body>
+</html>
